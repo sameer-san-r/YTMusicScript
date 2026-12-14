@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+/browser.json
+**/browser.json
+*auth*.json
+*session*.json
+*.log
+temp.txt
+.DS_Store
+Thumbs.db
